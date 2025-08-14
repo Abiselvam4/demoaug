@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f0;
+}
+
+header {
+  background-color: #ffb347;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.fruit-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 200px;
+  margin: 10px;
+  text-align: center;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.fruit-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  background-color: #eee;
+  padding: 10px;
+  font-size: 0.9em;
+}
